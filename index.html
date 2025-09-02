@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoke Social - Prototype</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #FF9933; /* Saffron */
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    /* Feed */
+    .feed {
+      padding: 10px 20px;
+    }
+    .post {
+      background: white;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .post-header {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+    }
+    .post-header img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+    .post-image img {
+      width: 100%;
+      border-radius: 0 0 15px 15px;
+    }
+    .post-actions {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+    }
+    .post-actions span {
+      margin-left: 10px;
+      color: #555;
+    }
+    .post-caption {
+      padding: 0 10px 10px;
+    }
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: white;
+      border-top: 1px solid #ddd;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+    .bottom-nav div {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+    }
+    .bottom-nav div.active {
+      color: #FF9933;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    Spoke Social 🇮🇳
+    <div>+ Post</div>
+  </header>
+
+  <!-- Feed -->
+  <div class="feed">
+    <!-- Post 1 -->
+    <div class="post">
+      <div class="post-header">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+        <span>Rahul Sharma</span>
+      </div>
+      <div class="post-image">
+        <img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33" alt="Post Image">
+      </div>
+      <div class="post-actions">
+        ❤️ <span>120 likes</span>
+      </div>
+      <div class="post-caption">
+        <strong>Rahul Sharma:</strong> Enjoying Ganesh Chaturthi celebrations in Pune! 🪔🎉
+      </div>
+    </div>
+
+    <!-- Post 2 -->
+    <div class="post">
+      <div class="post-header">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+        <span>Priya Patil</span>
+      </div>
+      <div class="post-image">
+        <img src="https://images.unsplash.com/photo-1589308078050-0187a6a9d9e0" alt="Post Image">
+      </div>
+      <div class="post-actions">
+        ❤️ <span>87 likes</span>
+      </div>
+      <div class="post-caption">
+        <strong>Priya Patil:</strong> Traditional Maharashtrian thali today 😋🍲
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <div class="bottom-nav">
+    <div class="active">Home</div>
+    <div>Explore</div>
+    <div>Post</div>
+    <div>Notifications</div>
+    <div>Profile</div>
+  </div>
+
+</body>
+</html>
